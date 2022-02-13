@@ -39,4 +39,4 @@ docker-compose down
       * Regenerate Secret
       * Copy value (ex. `95j1rTgYXaJJp9RM8U4Ei4cD5xR4AKWG` )
   * Users:
-     
+    * Add/Check user Tony ![Add user Tony](/assets/images/keycloak-create-user-Tony.png)

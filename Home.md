@@ -60,5 +60,6 @@ docker-compose down
   * Use _Tony_'s credentials
   * **_Sign In_**
 ![image](https://user-images.githubusercontent.com/250674/153760974-a3f00788-33e2-4006-9eaa-6983aa81a520.png)
+  * Protected application shows the HTTP headers
 
  

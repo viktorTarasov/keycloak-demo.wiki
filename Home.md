@@ -37,4 +37,6 @@ docker-compose down
     * Client Authenticator: `Client ID and Secret`
     * Secret
       * Regenerate Secret
-      * Copy value (ex. `95j1rTgYXaJJp9RM8U4Ei4cD5xR4AKWG` )   
+      * Copy value (ex. `95j1rTgYXaJJp9RM8U4Ei4cD5xR4AKWG` )
+  * Users:
+     

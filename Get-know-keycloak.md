@@ -140,4 +140,26 @@ $ mkdir demo
 $ docker run -d -p 9090:80 -v $(pwd)/demo/scripts:/usr/local/apache2/cgi-bin -v $(pwd)/demo/vendor:/usr/lib/perl5/vendor_perl hypoport/httpd-cgi
 ```
 
-#### The same test procedure to be used
+# With Google authentication provider  oauth2-proxy, httpd-cgi
+## oauth2-proxy configuration
+```
+http_address="localtest.me:4181"
+cookie_secret="OQINaROshtE9TcZkNAm-5Zs2Pv3xaWytBmc5W7sPX7w="
+email_domains=["*"]
+cookie_secure="false"
+upstreams="http://localtest.me:9090"
+pass_access_token="true"
+skip_provider_button="true"
+
+# Provider
+provider="google"
+redirect_url="http://localtest.me:4181/oauth2/callback"
+whitelist_domains=[".localtest.me:*"] # Required to allow redirection back to original requested target.
+ 
+client_id="123456789012-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.apps.googleusercontent.com"
+client_secret="GOCSPX-YYYYYYYYYYY-XXXXXXXXXXXXXXX_"
+```
+## Google API
+![image](https://user-images.githubusercontent.com/250674/153769988-6a2480f7-6850-4fe9-bbb1-eb7c8269dbfd.png)
+
+

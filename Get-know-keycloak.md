@@ -140,7 +140,7 @@ $ mkdir demo
 $ docker run -d -p 9090:80 -v $(pwd)/demo/scripts:/usr/local/apache2/cgi-bin -v $(pwd)/demo/vendor:/usr/lib/perl5/vendor_perl hypoport/httpd-cgi
 ```
 
-# With Google authentication provider  oauth2-proxy, httpd-cgi
+# Google provider, oauth2-proxy, httpd-cgi
 ## oauth2-proxy configuration
 ```
 http_address="localtest.me:4181"
@@ -163,11 +163,13 @@ client_secret="GOCSPX-YYYYYYYYYYY-XXXXXXXXXXXXXXX_"
 ![image](https://user-images.githubusercontent.com/250674/153769988-6a2480f7-6850-4fe9-bbb1-eb7c8269dbfd.png)
 
 
-# [Nginx As Reverse Proxy In Front Of Keycloak](https://medium.com/itnext/nginx-as-reverse-proxy-in-front-of-keycloak-21e4b3f8ec53)
- * In this blog we will cover:
+# NGNIX
+## Nginx As Reverse Proxy In Front Of Keycloak
+   Martina Ivaničová article in 'Medium' [link](https://medium.com/itnext/nginx-as-reverse-proxy-in-front-of-keycloak-21e4b3f8ec53)
    * Nginx serving static content
    * Routing traffic to Keycloak
    * Keycloak with managed databases
    * Serving over HTTPS
    * Security fine tunning
 
+[Here are](https://github.com/viktorTarasov/keycloak-demo/tree/master/martina-ivanicova-keycloak-nginx) tested _docker-compose.yml_ and _ngnix_ configurations (to be finished)

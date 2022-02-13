@@ -163,3 +163,11 @@ client_secret="GOCSPX-YYYYYYYYYYY-XXXXXXXXXXXXXXX_"
 ![image](https://user-images.githubusercontent.com/250674/153769988-6a2480f7-6850-4fe9-bbb1-eb7c8269dbfd.png)
 
 
+# [Nginx As Reverse Proxy In Front Of Keycloak](https://medium.com/itnext/nginx-as-reverse-proxy-in-front-of-keycloak-21e4b3f8ec53)
+ * In this blog we will cover:
+   * Nginx serving static content
+   * Routing traffic to Keycloak
+   * Keycloak with managed databases
+   * Serving over HTTPS
+   * Security fine tunning
+

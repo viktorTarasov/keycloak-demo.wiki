@@ -62,4 +62,23 @@ docker-compose down
 ![image](https://user-images.githubusercontent.com/250674/153760974-a3f00788-33e2-4006-9eaa-6983aa81a520.png)
   * Protected application shows the HTTP headers
 
+# With packages
+## Keycloak
+* Download from `https://github.com/keycloak/keycloak/releases/download/16.1.0/keycloak-16.1.0.tar.gz`
+* Install
+  ```
+  $ tar -xzf keycloak-16.1.0.tar.gz
+  $ cd keycloak-16.1.0/
+  $ ./bin/standalone.sh -Djboss.socket.binding.port-offset=200    # start with +200 for the default port numbers
+* Configure
+  * create _admin_ user
+  * login to 'Admin Cosole'
+  * create realm
+![image](https://user-images.githubusercontent.com/250674/153767331-d4e56d7e-9017-4774-8eea-aa1bb4bd290f.png)
+  * create client _demo_ 
+ 
+
+
+
+  ``` 
  

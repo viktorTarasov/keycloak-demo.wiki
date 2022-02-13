@@ -26,18 +26,39 @@ docker-compose down
   * localtest.me:8080
 
 ## Hints
-* Start with `docker-compose up` command (in non-detached mode)
+* Start with `docker-compose up -d` command (in detached mode)
 * Open keycloak admin console `http://localtest.me:8080/auth/admin/`
-* Check configuration of the _Demo_ client:
-  * Settings:
-    * Client Protocol: `openid-connect`
-    * Access Type: `confidential`
-    * Valid Redirect URIs: `http://localtest.me:4180/*` 
-  * Credentials:
-    * Client Authenticator: `Client ID and Secret`
-    * Secret
-      * Regenerate Secret
-      * Copy value (ex. `95j1rTgYXaJJp9RM8U4Ei4cD5xR4AKWG` )
-  * Users:
-    * Add/Check user Tony ![Add user Tony](/assets/images/keycloak-create-user-Tony.png)
+  * Check configuration of the _Demo_ client:
+    * Settings:
+      * Client Protocol: `openid-connect`
+      * Access Type: `confidential`
+      * Valid Redirect URIs: `http://localtest.me:4180/*` 
+    * Credentials:
+      * Client Authenticator: `Client ID and Secret`
+      * Secret
+        * **_Regenerate Secret_**
+        * Copy value (ex. `95j1rTgYXaJJp9RM8U4Ei4cD5xR4AKWG` )
+    * Users:
+      * _Tony_
+        * Add/Check user _Tony_
 ![image](https://user-images.githubusercontent.com/250674/153759944-5f7538a5-e063-40b3-a450-36226225f152.png)
+          * **_Save_** 
+        * Credentials
+          * new password values
+          * uncheck _Temporary_
+          * **_Set Password_**
+* Update _docker-compose.yml_:
+  * _gatekeeper_ service (update client secret value):
+     * `OAUTH2_PROXY_CLIENT_SECRET: "95j1rTgYXaJJp9RM8U4Ei4cD5xR4AKWG"`
+* restart gatekeeper:
+  * `docker-compose up --force-recreate --no-deps -d gatekeeper`    
+
+## Test
+* Open protected application `http://localtest.me:4180/`
+  * browser redirected to User credential prompt of Keycloak:
+![image](https://user-images.githubusercontent.com/250674/153760912-1a6d06e8-f61d-4192-8e21-866944fd1ab3.png)
+  * Use _Tony_'s credentials
+  * **_Sign In_**
+![image](https://user-images.githubusercontent.com/250674/153760974-a3f00788-33e2-4006-9eaa-6983aa81a520.png)
+
+ 

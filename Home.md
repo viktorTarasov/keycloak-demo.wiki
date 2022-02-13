@@ -40,3 +40,4 @@ docker-compose down
       * Copy value (ex. `95j1rTgYXaJJp9RM8U4Ei4cD5xR4AKWG` )
   * Users:
     * Add/Check user Tony ![Add user Tony](/assets/images/keycloak-create-user-Tony.png)
+![image](https://user-images.githubusercontent.com/250674/153759944-5f7538a5-e063-40b3-a450-36226225f152.png)

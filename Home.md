@@ -78,7 +78,7 @@ docker-compose down
 ![image](https://user-images.githubusercontent.com/250674/153767331-d4e56d7e-9017-4774-8eea-aa1bb4bd290f.png)
   * create client _demo_ (look hints `Check configuration of the _Demo_ client:`)
     * change _Access Type_ to _confidential_ and **_Save_**.
-      Tab 'Credentials' will apear.
+      Tab 'Credentials' will appear.
     * Regenerate and copy _Secret_
   * create User _Tony_ (look hints `Check configuration of the _Demo_ client:`)
 
